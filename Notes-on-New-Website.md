@@ -1,6 +1,6 @@
 Here are some notes about what I'd like to accomplish with the new website. 
 
-Frameworks (included via CDN links in <head>):
+Frameworks (included via CDN links in head tag):
 * jQuery
 * jQuery Mobile (for touch optimization). We may not need this, we'll see.
 * PureCSS (for most CSS things)
@@ -26,7 +26,7 @@ Footer
 Somewhere
 
 Other Things to Add
-- [ ] Facebook crawler optimization using <head><meta content="og:x"> tags
+- [ ] Facebook crawler optimization using head meta tags
 - [ ] Google Webmaster Tools optimization
 - [ ] Website Modification/Update Request Google Form
 - [ ] A common AJAX-->PHP-->MySQL Uploader
