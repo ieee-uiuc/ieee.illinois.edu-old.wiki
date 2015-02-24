@@ -14,49 +14,47 @@
         * Description of the director
         * Link to committee
 
+- [ ] News/Events (dropdown)
+    * All upcoming events
+    * Calendar
+        * Needs to connect to our Google Calendar, feed events to it (so users can have an ics feed)
+        * Design
+            * Make a table that pulls from DB, OR
+            * Embed Google Calendar
+        * Use JS to create an event invite if they want to add it to their calendar
+    * Announce Archive
+    * Twitter stream
+
+- [ ] Join
+    * Master DB of all members
+    * Registration page: Name, NetID, UIN, national member id (optional), resume (optional), mailing lists
+    * Option to join following mailing lists: Announce, committees
+        * Easy way to unsubscribe (some PHP script with POST parameter being the name of list)
+        * Unsubscribe link in emails should link to the PHP script
+    * Get rid of the skillset database
+    * If you want to update information, you can by just filling it out again (since we won't have log-ins).
+
+- [ ] Corporate Relations
+    * How to request a tech talk/info session, with email contact
+    * Form to request tech talk/info session
+    * Resume access
+    * Link to upcoming events
+
+- [ ] Awards
+    * Based on EC Awards website
+    * List of student awards. (faculty awards?)
+    * Some voting mechanism
+    * About, committee members, contact?
+	
+- [ ] Spark - Just link to it, doesn't need folder
+
 - [ ] Contact Us
     * Address/RSO office
     * Links to social media
     * Link to National IEEE
 
-News/events (dropdown)
-	Twitter embedded box
-	upcoming events (same db as the news slider, announce), but more than just the important ones
-	calendar
-		should integrate with announce/mysql db, only show the ones that people said should show up
-		the db should connect to our google calendar, feed events to it (so users can have an ics feed)
-		for the front end on the website itself, we can either make our own table that pulls events from the db or just iframe the google calendar
-		use js to create an event invite if they want to add it to their calendar
-	Announce Archive
-
-join
-	master DB of all members
-	national member id
-	option to join announce signup and any committee mailing lists
-	Get rid of the skillset database
-	integrate with resume databases
-		should be able to login and modify?
-		Or just when you fill it out again instead of adding it should update
-	easy way to unsubscribe from Announce
-		Make an unsubscribe page, with a GET/POST query from email to easily do it
-	Registration page should have check box option to join committee lists (like ACM), name netid uin etc entry, and announce join
-	integrate IEEE joining, committee joining, announce joining, resume databases
-
-corporate relations page
-	tech talk and info sessions info (how to get one, contact email/form for this)
-	donation link
-	resume database access
-	link to events/calendar
-
-Awards (not main priority)
-	based on EC awards
-	about, committee members, contact?
-	list of student, faculty, society awards
-	some voting mechanism
-	
-link to spark (doesn't need folder)
-
-Internal (should /internal/, but not on navbar)
-	announce request
-		options for announce,  events page, front news slider, and links to ece the wire/TV links
-	announce generation
+- [ ] Internal (should be /internal/, but not on navbar)
+    * Announce Request
+        * Options to put request on: Announce, News/Events DB/page, Front News Slider
+        * Links to ECE Wire, EngrIT TV form
+    * Announce Generation
