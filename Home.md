@@ -1,5 +1,7 @@
 Welcome to the wiki for the new IEEE website!
 
-Take a look at the pages "Notes on New Website" and "Site Content".
-
-I'll be adding meeting recaps [here](https://github.com/ieee-uiuc/IT-Meeting-Recaps/wiki) as well.
+Some important pages to be aware of: 
+    * [Notes on New Website](https://github.com/ieee-uiuc/new/wiki/Notes-on-New-Website)
+    * [Site Content](https://github.com/ieee-uiuc/new/wiki/Site-Content)
+    * [Issues Tracker](https://github.com/ieee-uiuc/new/issues
+    * [Meeting Recaps](https://github.com/ieee-uiuc/IT-Meeting-Recaps/wiki)
