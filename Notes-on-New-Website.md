@@ -44,7 +44,5 @@ Things to implement later
 Database Things
 - [ ] Move MySQL log in info to a common external file, lock it down with htaccess
 - [ ] Should only need one DB, with the following tables:
-    * Upcoming Events/Calendar
-    * Announce
-    * Resumes?
-    * Committee signups?
+    * Announce, Upcoming Events/Calendar
+    * Member info, resumes, committee membership
