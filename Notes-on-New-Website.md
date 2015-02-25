@@ -13,9 +13,13 @@ Design:
     * Complementary Orange: #E37222
 * Some sort of parallax scrolling from the main image down.
 * Some PureCSS layouts we can use for inspiration:
-    * [Fixed Menu Bar](http://purecss.io/layouts/marketing/)
-    * [Horizontal to Vertical Menu](http://purecss.io/layouts/tucked-menu-vertical/)
 - [ ] Finalize a design with Caleb, Sheel
+
+Some design aspects I'd like to mimic:
+    * [Fixed Nav Bar, Parallax Scrolling](http://purecss.io/layouts/marketing/)
+    * [Transparent nav bar, then solid](http://ironsummitmedia.github.io/startbootstrap-grayscale/)
+    * [Horizontal to Vertical Menu](http://purecss.io/layouts/tucked-menu-vertical/)
+    * [Line Indicator Animation on Nav Bar](http://css-tricks.com/jquery-magicline-navigation/)
 	
 Navigation Bar:
 * Link to: About (dropdown), News (dropdown), Join, Corporate, Awards, Contact
