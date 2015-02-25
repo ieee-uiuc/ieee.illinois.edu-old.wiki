@@ -12,6 +12,9 @@ Design:
     * IEEE Blue: #0b5172
     * Complementary Orange: #E37222
 * Some sort of parallax scrolling from the main image down.
+* Some PureCSS layouts we can use for inspiration:
+    * [Fixed Menu Bar](http://purecss.io/layouts/marketing/)
+    * [Horizontal to Vertical Menu](http://purecss.io/layouts/tucked-menu-vertical/)
 - [ ] Finalize a design with Caleb, Sheel
 	
 Navigation Bar:
