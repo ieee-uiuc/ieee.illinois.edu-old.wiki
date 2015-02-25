@@ -3,7 +3,6 @@ Here are some notes about what I'd like to accomplish with the new website.
 Frameworks (included via CDN links in head tag):
 * jQuery
 * jQuery Mobile (for touch optimization). We may not need this, we'll see.
-* PureCSS (for most CSS things)
 * Bootstrap (only for the menu really, since we want a nice horizontal menu)
 	
 Design: 
