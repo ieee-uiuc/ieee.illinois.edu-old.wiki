@@ -58,3 +58,8 @@
         * Options to put request on: Announce, News/Events DB/page, Front News Slider
         * Links to ECE Wire, EngrIT TV form
     * Announce Generation
+
+- [ ] Problem of the Week
+    * Link to Problem of the Week
+    * Archive old problems and solutions
+    * Be able to track user submissions (email? netid?)
