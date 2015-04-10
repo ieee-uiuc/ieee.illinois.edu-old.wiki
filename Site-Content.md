@@ -1,44 +1,42 @@
-- [ ] Front page
-    * main info and links
-    * section for upcoming events (photo/news slider like ece.illinois.edu, or pulse.ece.illinois.edu/2014)
+- [x] Front page
+    - [x] main info and links
+    - [x] twitter embed
+    - [x] problem of the week
+    - [ ] section for upcoming events (photo/news slider like ece.illinois.edu, or pulse.ece.illinois.edu/2014)
         * links to posts for more info as necessary, if they're still active/valid events
 
-- [ ] About (navbar should have dropdown menu)
-    - [ ] About IEEE UIUC | See Issue #8
+- [x] About
+    - [x] About IEEE UIUC | See Issue #8
         * History and description of IEEE UIUC
         * History and description of national IEEE
-    - [ ] Committees | See Issue #7
+    - [x] Committees | See Issue #7
         * Description of the committee
         * Link to contact director
-    - [ ] Exec Board | See Issue #6
+    - [x] Exec Board | See Issue #6
         * Description of the director
         * Link to committee
 
-- [ ] News/Events (dropdown)
+- [] News/Events (dropdown)
     * All upcoming events
     * Calendar
-        * Needs to connect to our Google Calendar, feed events to it (so users can have an ics feed)
-        * Design
-            * Make a table that pulls from DB, OR
-            * Embed Google Calendar
-        * Use JS to create an event invite if they want to add it to their calendar
+        - [x] Just embed the Google calendar since it has all the other RSO calendars and an option to add it to your account
+        - [ ] Look into theming it
     * Announce Archive
     * Twitter stream
 
 - [ ] Join
     * Master DB of all members
-    * Registration page: Name, NetID, UIN, national member id (optional), resume (optional), mailing lists
+    [x] Registration page: Name, NetID, UIN, national member id (optional), resume (optional), mailing lists
     * Option to join following mailing lists: Announce, committees
         * Easy way to unsubscribe (some PHP script with POST parameter being the name of list)
-        * Unsubscribe link in emails should link to the PHP script
-    * Get rid of the skillset database
+        * Unsubscribe link in emails should link to the PHP scrip
     * If you want to update information, you can by just filling it out again (since we won't have log-ins).
 
 - [ ] Corporate Relations
     * How to request a tech talk/info session, with email contact
-    * Form to request tech talk/info session
+    * Form to request tech talk/info session (Google Doc)
     * Resume access
-    * Link to upcoming events
+    * Link to upcoming events?
 
 - [ ] Awards
     * Based on EC Awards website
@@ -48,7 +46,7 @@
 	
 - [ ] Spark - Just link to it, doesn't need folder
 
-- [ ] Contact Us
+- [x] Contact Us
     * Address/RSO office
     * Links to social media
     * Link to National IEEE
