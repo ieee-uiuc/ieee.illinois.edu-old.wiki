@@ -15,8 +15,8 @@
 
 - [ ] Join
     * Master DB of all members
-    [x] Registration page: Name, NetID, UIN, national member id (optional), resume (optional), mailing lists
-    [x] Option to join following mailing lists: Announce, committees, TAGs
+    - [x] Registration page: Name, NetID, UIN, national member id (optional), resume (optional), mailing lists
+    - [x] Option to join following mailing lists: Announce, committees, TAGs
         * Easy way to unsubscribe (some PHP script with POST parameter being the name of list)
         * Unsubscribe link in emails should link to the PHP script
         * Sympa has a footer option with variables so we can set up an unsubscribe option
